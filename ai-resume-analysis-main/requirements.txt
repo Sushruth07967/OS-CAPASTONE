@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+supabase
+python-multipart
+nltk
+PyPDF2
+python-docx
